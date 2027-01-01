@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/arihantbaghel601-eng/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/arihantbaghel601-eng/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0724-find-pivot-index](https://github.com/arihantbaghel601-eng/DSA/tree/master/0724-find-pivot-index) |
 | [1672-richest-customer-wealth](https://github.com/arihantbaghel601-eng/DSA/tree/master/1672-richest-customer-wealth) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/arihantbaghel601-eng/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/arihantbaghel601-eng/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Bit Manipulation
 |  |
